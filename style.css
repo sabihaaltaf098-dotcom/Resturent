@@ -1,0 +1,57 @@
+* {
+    padding: 0;
+    margin: 0;
+    color: white;
+}
+
+ #navbar {
+     background-color: black;
+     height: 60px;
+     
+
+ }
+
+ button {
+    background-color: red;
+ }
+
+ #logo {
+    color: red;
+    font-size: 25px;
+ }
+
+ a {
+    margin-right: 150px;
+ }
+
+ .image-container {
+  position: relative;
+  display: inline-block;
+}
+
+.image-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overlay-text {
+   position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background: rgba(0, 0, 0, 0.45); 
+    padding: 18px 45px;
+    border-radius: 8px;
+    font-size: 48px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    backdrop-filter: blur(4px);
+}
+
+a { 
+   text-decoration: none;
+}
